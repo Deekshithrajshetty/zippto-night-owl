@@ -1,0 +1,7 @@
+data/orders.csv
+data/customers.csv
+data/experiment_assignment.csv
+data/stores.csv
+data/riders.csv
+data/cost_*
+__pycache__/
